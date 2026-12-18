@@ -55,3 +55,12 @@ Kdor GitHuba res ne more uporabljati, odda ZIP s popravljenimi datotekami in izp
 ## Licenca
 
 MIT – glejte `LICENSE`.
+
+
+## Error review
+
+| Error | Cause | Fix | How I checked |
+|---|---|---|---|
+| 1 — Fixed Number One | `.seznam` searches for a class. | Use `#seznam` to find the list by ID. | Opened the page and checked that the event list displayed. |
+| 2 — Fixed Number Two | The list was saved without JSON conversion. | Use `JSON.stringify(dogodki)`. | Added an event with a location and reloaded the page. It remained. |
+| 3 — Fixed Number Three | Events were sorted by name. | Sort by `datum` instead. | Added events for 20, 21 and 22 December. They appeared in date order. |
